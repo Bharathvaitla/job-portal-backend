@@ -1,10 +1,10 @@
-package com.bharath.job_portal_backend;
+package com.bharath.user_service;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class JobPortalBackendApplicationTests {
+class UserServiceApplicationTests {
 
 	@Test
 	void contextLoads() {
